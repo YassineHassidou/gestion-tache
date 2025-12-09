@@ -35,6 +35,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
+        println("Hello")
         // Initialiser les vues
         editTextNom = findViewById(R.id.editTextText)
         editTextDescription = findViewById(R.id.editTextText2)
