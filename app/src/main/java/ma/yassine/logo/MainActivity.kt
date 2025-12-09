@@ -93,7 +93,7 @@ class MainActivity : AppCompatActivity() {
         // Afficher un message de confirmation
         Toast.makeText(
             this,
-            "✅ Tâche ajoutée! Total: ${listeTaches.size} tâche(s)",
+            "Tâche ajoutée! Total: ${listeTaches.size} tâche(s)",
             Toast.LENGTH_SHORT
         ).show()
 
@@ -105,14 +105,14 @@ class MainActivity : AppCompatActivity() {
     // Fonction pour afficher la dernière tâche
     private fun afficherDerniereTache() {
         if (listeTaches.isEmpty()) {
-            Toast.makeText(this, "❌ Aucune tâche enregistrée", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, " Aucune tâche enregistrée", Toast.LENGTH_SHORT).show()
             return
         }
 
         // Récupérer la dernière tâche
         val derniereTache = listeTaches.last()
 
-        // ⬇️⬇️⬇️  Remplir les champs avec les données de la tâche  ⬇️⬇️⬇️
+        //  Remplir les champs avec les données de la tâche
         editTextNom.setText(derniereTache.nom)
         editTextDescription.setText(derniereTache.description)
         editTextDate.setText(derniereTache.date)
@@ -125,7 +125,7 @@ class MainActivity : AppCompatActivity() {
         spinnerStatut.setSelection(position)
 
         // Afficher message (optionnel)
-        Toast.makeText(this, "✔️ Dernière tâche chargée !", Toast.LENGTH_SHORT).show()
+        Toast.makeText(this, " Dernière tâche chargée !", Toast.LENGTH_SHORT).show()
     }
 
 
